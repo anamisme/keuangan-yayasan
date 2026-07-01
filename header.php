@@ -38,6 +38,9 @@
                     <a class="nav-link" href="pembayaran.php"><i class="bi bi-cash"></i> Pembayaran</a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link" href="tahun_ajaran.php"><i class="bi bi-calendar-up"></i> Tahun Ajaran</a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link" href="import.php"><i class="bi bi-upload"></i> Import Excel</a>
                 </li>
                 <li class="nav-item">
