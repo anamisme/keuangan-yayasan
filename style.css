@@ -1,0 +1,7 @@
+body { background: #f5f7fa; font-size: 14px; }
+.card { border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.card-header { background: #fff; border-bottom: 2px solid #f0f0f0; }
+.table th { white-space: nowrap; background: #f8f9fa; }
+.navbar { box-shadow: 0 2px 4px rgba(0,0,0,.1); }
+.footer { border-top: 1px solid #dee2e6; }
+.bi { margin-right: 4px; }

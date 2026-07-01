@@ -1,0 +1,7 @@
+{
+    "name": "yayasan/keuangan",
+    "description": "Aplikasi Keuangan Yayasan",
+    "require": {
+        "phpoffice/phpspreadsheet": "^1.29"
+    }
+}
